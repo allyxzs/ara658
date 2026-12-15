@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html><body>
+<div class="ocr_page" title="bbox 0 0 1200 1600; ppageno 0">
+ <span class="ocr_line" title="bbox 80 100 700 130">
+  <span class="ocrx_word" title="bbox 80 100 220 128; x_wconf 94">Inventário</span>
+  <span class="ocrx_word" title="bbox 230 100 300 128; x_wconf 97">do</span>
+  <span class="ocrx_word" title="bbox 310 100 430 128; x_wconf 89">arquivo</span>
+  <span class="ocrx_word" title="bbox 440 100 560 128; x_wconf 38">centrai</span>
+ </span>
+ <span class="ocr_line" title="bbox 80 150 700 180">
+  <span class="ocrx_word" title="bbox 80 150 200 178; x_wconf 92">Pastas</span>
+  <span class="ocrx_word" title="bbox 210 150 260 178; x_wconf 71">de</span>
+  <span class="ocrx_word" title="bbox 270 150 390 178; x_wconf 96">contratos</span>
+  <span class="ocrx_word" title="bbox 400 150 470 178; x_wconf 66">antigos</span>
+ </span>
+</div>
+</body></html>
