@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="960" height="430" fill="#ece7db"/>
+<text x="48" y="52" font-family="Georgia,serif" font-size="30" fill="#2b2b26">ARA 658 · OCR em Lote</text>
+<text x="48" y="80" font-family="Georgia,serif" font-size="16" fill="#5c574c">confiança das palavras da demo (saída de OCR já gerada)</text>
+<polygon points="86,138 330,86 372,118 128,172" fill="#3c4043"/>
+<rect x="70" y="132" width="300" height="216" rx="14" fill="#565d60"/>
+<rect x="92" y="150" width="248" height="182" fill="#fdfcf6"/>
+<rect x="118" y="168" width="210" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="192" width="176" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="216" width="142" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="240" width="210" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="264" width="176" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="288" width="142" height="9" rx="4" fill="#9aa39b"/><rect x="118" y="312" width="210" height="9" rx="4" fill="#9aa39b"/>
+<rect x="252" y="214" width="66" height="15" fill="none" stroke="#b33a2b" stroke-width="3"/><rect x="118" y="262" width="52" height="15" fill="none" stroke="#d97b29" stroke-width="3"/>
+<rect x="92" y="228" width="248" height="10" fill="#7fd4c1" opacity="0.85"/>
+<rect x="70" y="348" width="300" height="26" rx="8" fill="#2f3336"/>
+<circle cx="338" cy="361" r="6" fill="#7fd4c1"/>
+<text x="48" y="408" font-family="Georgia,serif" font-size="14" fill="#5c574c">não faz OCR: organiza texto/hOCR/TSV de quem fez (ex.: Tesseract)</text>
+<rect x="470" y="287.1" width="58" height="42.9" fill="#b33a2b"/><text x="499" y="279.1" text-anchor="middle" font-size="17" fill="#2b2b26">2</text><text x="499" y="356" text-anchor="middle" font-size="15" fill="#2b2b26"><50</text><rect x="556" y="265.7" width="58" height="64.3" fill="#d97b29"/><text x="585" y="257.7" text-anchor="middle" font-size="17" fill="#2b2b26">3</text><text x="585" y="356" text-anchor="middle" font-size="15" fill="#2b2b26">50-70</text><rect x="642" y="308.6" width="58" height="21.4" fill="#c9a227"/><text x="671" y="300.6" text-anchor="middle" font-size="17" fill="#2b2b26">1</text><text x="671" y="356" text-anchor="middle" font-size="15" fill="#2b2b26">70-85</text><rect x="728" y="201.4" width="58" height="128.6" fill="#5d8a4a"/><text x="757" y="193.4" text-anchor="middle" font-size="17" fill="#2b2b26">6</text><text x="757" y="356" text-anchor="middle" font-size="15" fill="#2b2b26">85-95</text><rect x="814" y="180.0" width="58" height="150.0" fill="#2e6f5e"/><text x="843" y="172.0" text-anchor="middle" font-size="17" fill="#2b2b26">7</text><text x="843" y="356" text-anchor="middle" font-size="15" fill="#2b2b26">>=95</text>
+<line x1="452" y1="330" x2="918" y2="330" stroke="#2b2b26" stroke-width="2"/>
+<text x="470" y="392" font-family="Georgia,serif" font-size="15" fill="#2b2b26">faixas de confiança (%)</text>
+</svg>
